@@ -26,7 +26,29 @@ Instructions:
 ![Browse for file input](https://github.com/rjantjies/Program-For-Designing-Internal-Ballistics-Of-A-Rocket-Motor/blob/master/Images/Figure%206%20-%20Browse%20file%20input.png) 
  
 Search for the file, select it and click **Open**.  
-Please note that the filename including its extension must be maximum of 9 characters, otherwise the program will produce errors.
+Please note that the filename including its extension must be maximum of 9 characters, otherwise the program will produce errors.  
+5. Follow the same procedure for the '.trm', '.isp' and '.pe' data files.  
+6. Click on **Continue**. This should open the parameter input page.  
+  
+## The parameter input page:
+On the parameter input page all the parameters required for the calculations must be provided by the user. These include physical parameters of the missile, burn rate data, nozzle dimensions, ambient pressures and temperatures, termination constants, etc.  
+![Parameter input page](https://github.com/rjantjies/Program-For-Designing-Internal-Ballistics-Of-A-Rocket-Motor/blob/master/Images/Figure%207%20-%20Parameter%20input%20page.png)  
+  
+Instructions:  
+1. A choice must be made between using polynomial burn rate data or Vielle's law. Use the the drop-down menu in the top left corner for that. If Vielle's law is chosen, the Polynomial burn rate data section disappears:  
+![Vielle's law option](https://github.com/rjantjies/Program-For-Designing-Internal-Ballistics-Of-A-Rocket-Motor/blob/master/Images/Figure%208%20-%20Viell'es%20law%20option.png)  
+Also, if instead the Polynomial burn rate data option is chosen it will display the window as shown below:  
+![Polynomial burn rate data option](https://github.com/rjantjies/Program-For-Designing-Internal-Ballistics-Of-A-Rocket-Motor/blob/master/Images/Figure%209%20-%20Polynomial%20data%20option.png)  
+2. Input parameters, default values can be changed if necessary.  
+3. For polynomial burn rate data choose the order of the polynomial using the appropriate popup menu.For an order of less than 5, the following will be displayed on the window that appears. Here C0 represents the constant while C4 is the highest order coefficient.   
+![Polynomial data input (1)](https://github.com/rjantjies/Program-For-Designing-Internal-Ballistics-Of-A-Rocket-Motor/blob/master/Images/Figure%2010%20-%20Polynomial%20data%20input%20(1).png)  
+For an order greater or equal to 5, the following window will be displayed:  
+![Polynomial data input (2)](https://github.com/rjantjies/Program-For-Designing-Internal-Ballistics-Of-A-Rocket-Motor/blob/master/Images/Figure%2011%20-%20Polynomial%20data%20input%20(2).png)  
+Coefficients have to be entered in the format shown, enclosed in square brackets. The number on the far left represents highest order coefficient while the number on the far right represents the constant.  
+4. An option on whether to input the exit diameter or expansion ratio of the nozzle is provided. Choose one and enter the appropriate value.  
+5. An option is provided either to work with the booster or the booster together with a sustainer.  
+
+
 
 
   
